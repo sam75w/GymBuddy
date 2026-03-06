@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0E0E0E"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/tvDetailsTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Workout Title"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Focus"
+        android:textColor="#BBBBBB"
+        android:textSize="14sp"
+        android:layout_marginTop="14dp" />
+
+    <TextView
+        android:id="@+id/tvDetailsFocus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chest + Triceps"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="6dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Duration"
+        android:textColor="#BBBBBB"
+        android:textSize="14sp"
+        android:layout_marginTop="18dp" />
+
+    <TextView
+        android:id="@+id/tvDetailsMinutes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0 min"
+        android:textColor="#FF3B30"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="6dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#222222"
+        android:layout_marginTop="22dp"
+        android:layout_marginBottom="18dp"/>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Back"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#1C1C1C" />
+
+</LinearLayout>
